@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog — Warm Human Connection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="mark">WH</div>
+        <div class="brand-text">
+          <strong>Warm Human</strong>
+          <small>Heart-centered sales coaching</small>
+        </div>
+      </a>
+
+      <!-- Simple Menu Button -->
+      <button class="nav-toggle" onclick="toggleMenu()">
+        <span class="menu-icon">☰</span>
+        <span class="menu-text">Menu</span>
+      </button>
+
+      <!-- Navigation -->
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" onclick="toggleTheme()">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- HERO -->
+    <section class="hero hero-blog">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 class="handwritten">Insights from the Heart</h1>
+          <p class="sub">Reflections on empathy, authenticity, and human growth in business and beyond.</p>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-photo" style="background-image:url('images/blog-hero.jpg')" role="img" aria-label="Notebook and coffee photo"></div>
+          <p class="muted">Morning journaling before coaching sessions.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FEATURED ARTICLE -->
+    <section class="container reveal">
+      <h3>Featured Article</h3>
+      <div class="featured-article card">
+        <img src="images/blog-featured.jpg" alt="Empathy at work" />
+        <div class="content">
+          <h4>Empathy at Work: Redefining Sales Culture</h4>
+          <p>Most sales teams focus on numbers, but those who focus on *understanding people* create sustainable success. 
+          Here’s how empathy turned one corporate team’s burnout into balanced brilliance.</p>
+          <a href="#" class="btn btn-small btn-ghost">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG GRID -->
+    <section class="container blog-grid reveal">
+      <article class="post card">
+        <img src="images/blog-1.jpg" alt="Authenticity in sales" />
+        <h3>Authenticity Sells Itself</h3>
+        <p>Why being genuine is the most powerful persuasion strategy you can learn.</p>
+        <a href="#" class="btn btn-ghost btn-small">Read More</a>
+      </article>
+
+      <article class="post card">
+        <img src="images/blog-2.jpg" alt="Empathy communication" />
+        <h3>Quiet Power of Empathy</h3>
+        <p>How listening deeper builds trust faster — and makes you a better leader.</p>
+        <a href="#" class="btn btn-ghost btn-small">Read More</a>
+      </article>
+
+      <article class="post card">
+        <img src="images/blog-3.jpg" alt="Mindset reset" />
+        <h3>Reset Your Mindset</h3>
+        <p>Three gentle mental shifts that help you stay grounded under pressure.</p>
+        <a href="#" class="btn btn-ghost btn-small">Read More</a>
+      </article>
+
+      <article class="post card">
+        <img src="images/blog-4.jpg" alt="Authentic leadership" />
+        <h3>Leading with Vulnerability</h3>
+        <p>Discover how openness and humility become your greatest influence tools.</p>
+        <a href="#" class="btn btn-ghost btn-small">Read More</a>
+      </article>
+    </section>
+
+    <!-- FREE RESOURCE BANNER -->
+    <section class="container reveal" style="margin-top:40px;">
+      <div class="lead-magnet card">
+        <h4>🎁 Free Resource: “7 Empathetic Questions that Close Conversations Naturally”</h4>
+        <p class="muted">Join 3,000+ readers receiving monthly empathy-driven insights and tools for authentic growth.</p>
+        <a href="contact.html" class="btn btn-primary">Get Your Copy</a>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER SIGNUP -->
+    <section class="container newsletter reveal" style="margin-top:40px;">
+      <h3>Join the Growth Circle 🌻</h3>
+      <p>Receive reflections, practical insights, and behind-the-scenes stories from my coaching practice.</p>
+      <form onsubmit="subscribe(event)">
+        <input type="email" id="newsletterEmail" placeholder="Your email address" required />
+        <button class="btn btn-primary" type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Aria — Heart-centered Sales Coach</p>
+      <div class="social">
+        <a href="#">LinkedIn</a> · <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a class="fab fab-whatsapp" href="#" onclick="openWhatsApp()">💬</a>
+  <a class="fab fab-email" href="mailto:hello@example.com">✉️</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Testimonials — Warm Human Connection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="mark">WH</div>
+        <div class="brand-text">
+          <strong>Warm Human</strong>
+          <small>Heart-centered sales coaching</small>
+        </div>
+      </a>
+
+      <!-- Simple Menu Button -->
+      <button class="nav-toggle" onclick="toggleMenu()">
+        <span class="menu-icon">☰</span>
+        <span class="menu-text">Menu</span>
+      </button>
+
+      <!-- Navigation -->
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="testimonials.html" class="active">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" onclick="toggleTheme()">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- HERO -->
+    <section class="hero hero-testimonials">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 class="handwritten">Stories of Growth & Connection</h1>
+          <p class="sub">Real voices. Genuine change. Human stories that redefine success.</p>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-photo" style="background-image:url('images/testimonials-hero.jpg')" role="img" aria-label="Smiling group after workshop"></div>
+          <p class="muted">Captured at the “Sales with Soul” retreat, 2024.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL GRID -->
+    <section class="container reveal testimonials-grid">
+      <article class="card">
+        <p>“Aria’s empathy-based approach completely changed how I talk to clients. I stopped ‘pitching’ and started having real conversations — and my close rate improved naturally.”</p>
+        <strong>— Meera, Sales Manager</strong>
+      </article>
+
+      <article class="card">
+        <p>“Before coaching, I felt nervous every time I had to present. After three sessions, I could speak confidently to an audience of 200.”</p>
+        <strong>— Rajesh, Business Consultant</strong>
+      </article>
+
+      <article class="card">
+        <p>“Our startup team learned that empathy doesn’t slow sales — it accelerates trust. We saw results within weeks.”</p>
+        <strong>— Priya, Founder at Bloom Tech</strong>
+      </article>
+
+      <article class="card">
+        <p>“I no longer fear rejection. I see every conversation as a connection. Aria helped me see that shift.”</p>
+        <strong>— Nikhil, Account Executive</strong>
+      </article>
+    </section>
+
+    <!-- BEFORE & AFTER MINI STORIES -->
+    <section class="container reveal" style="margin-top:40px;">
+      <h3>Before & After</h3>
+      <div class="before-after">
+        <div>
+          <h4>Before</h4>
+          <p>❌ “I used to rush calls, afraid of silence.”</p>
+          <p>❌ “Every ‘no’ felt personal.”</p>
+        </div>
+        <div>
+          <h4>After</h4>
+          <p>✅ “Now I pause, listen, and clients open up.”</p>
+          <p>✅ “Rejection became redirection.”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY GALLERY -->
+    <section class="container reveal" style="margin-top:40px;">
+      <h3>Our Community in Action</h3>
+      <div class="gallery small">
+        <img src="images/community-1.jpg" alt="Team collaboration">
+        <img src="images/community-2.jpg" alt="Workshop laughter">
+        <img src="images/community-3.jpg" alt="Reflection moment">
+        <img src="images/community-4.jpg" alt="Outdoor retreat">
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container intro-quote reveal" style="margin-top:40px;">
+      <blockquote>“Empathy changes not only how we sell — but who we become while selling.”</blockquote>
+      <p class="muted">— Aria</p>
+      <div style="margin-top:16px;">
+        <a href="contact.html" class="btn btn-primary">Start Your Journey</a>
+        <a href="programs.html" class="btn btn-ghost">View Programs</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Aria — Heart-centered Sales Coach</p>
+      <div class="social">
+        <a href="#">LinkedIn</a> · <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a class="fab fab-whatsapp" href="#" onclick="openWhatsApp()">💬</a>
+  <a class="fab fab-email" href="mailto:hello@example.com">✉️</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

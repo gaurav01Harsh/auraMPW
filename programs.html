@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Programs — Warm Human Connection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="mark">WH</div>
+        <div class="brand-text">
+          <strong>Warm Human</strong>
+          <small>Heart-centered sales coaching</small>
+        </div>
+      </a>
+
+      <!-- Simple Menu Button -->
+      <button class="nav-toggle" onclick="toggleMenu()">
+        <span class="menu-icon">☰</span>
+        <span class="menu-text">Menu</span>
+      </button>
+
+      <!-- Navigation -->
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html" class="active">Programs</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" onclick="toggleTheme()">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- HERO -->
+    <section class="hero hero-programs">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 class="handwritten">Grow Through Empathy</h1>
+          <p class="sub">
+            Programs and workshops designed to help you connect deeply, communicate clearly,
+            and sell confidently — with empathy as your core skill.
+          </p>
+          <a href="contact.html" class="btn btn-primary">Join a Session</a>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-photo" style="background-image:url('images/programs-hero.jpg')" role="img" aria-label="Coaching workshop photo"></div>
+          <p class="muted">Captured during a leadership session in Goa.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROGRAM LIST -->
+    <section class="container programs-list reveal">
+      <article class="prog">
+        <h3>🌱 Emotional Intelligence Workshops</h3>
+        <p>
+          Develop emotional awareness to navigate client conversations with empathy. 
+          Learn active listening, presence, and reflective questioning through real scenarios.
+        </p>
+        <p class="muted">Duration: 1-day intensive / Available online or in-person.</p>
+      </article>
+
+      <article class="prog">
+        <h3>🌿 Confidence Coaching (1:1)</h3>
+        <p>
+          Personalized sessions designed to replace self-doubt with self-assurance. 
+          Learn to express your message clearly and confidently — without performance pressure.
+        </p>
+        <p class="muted">Includes 4 one-hour calls + private reflection journal.</p>
+      </article>
+
+      <article class="prog">
+        <h3>☀️ Mindset Reset Series</h3>
+        <p>
+          Learn tools to identify limiting beliefs and shift toward a growth-oriented perspective.
+          Create a personal mindset map that supports your goals and daily habits.
+        </p>
+        <p class="muted">Three 90-minute workshops + reflection exercises.</p>
+      </article>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="container reveal" style="margin-top:30px;">
+      <h3>Program Highlights</h3>
+      <ul class="milestones">
+        <li>💬 Role-play practice for real-life client calls</li>
+        <li>📓 Reflection prompts and journaling templates</li>
+        <li>🎥 Optional recorded feedback sessions</li>
+        <li>🤝 Group learning with collaborative exercises</li>
+      </ul>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section class="container reveal" style="margin-top:40px;">
+      <h3>Upcoming Workshop Schedule</h3>
+      <table class="schedule">
+        <tr><th>Date</th><th>Workshop</th><th>Location</th></tr>
+        <tr><td>Nov 18, 2025</td><td>Mindset Reset Live</td><td>Pune</td></tr>
+        <tr><td>Dec 05, 2025</td><td>Emotional Intelligence Lab</td><td>Online (Zoom)</td></tr>
+        <tr><td>Jan 12, 2026</td><td>Confidence for Leaders</td><td>Bangalore</td></tr>
+      </table>
+    </section>
+
+    <!-- CTA -->
+    <section class="container intro-quote reveal" style="margin-top:40px;">
+      <blockquote>“Growth happens when empathy meets consistency.”</blockquote>
+      <p class="muted">— Aria</p>
+      <div style="margin-top:16px;">
+        <a href="contact.html" class="btn btn-primary">Apply for Coaching</a>
+        <a href="testimonials.html" class="btn btn-ghost">See Client Stories</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Aria — Heart-centered Sales Coach</p>
+      <div class="social">
+        <a href="#">LinkedIn</a> · <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a class="fab fab-whatsapp" href="#" onclick="openWhatsApp()">💬</a>
+  <a class="fab fab-email" href="mailto:hello@example.com">✉️</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

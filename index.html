@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Warm Human Connection — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="mark">WH</div>
+        <div class="brand-text">
+          <strong>Warm Human</strong>
+          <small>Heart-centered sales coaching</small>
+        </div>
+      </a>
+
+      <!-- Simple Menu Button -->
+      <button class="nav-toggle" onclick="toggleMenu()">
+        <span class="menu-icon">☰</span>
+        <span class="menu-text">Menu</span>
+      </button>
+
+      <!-- Navigation -->
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" onclick="toggleTheme()">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- HERO -->
+    <section class="hero hero-home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 class="handwritten">Empathy Sells. Connection Converts.</h1>
+          <p class="sub">
+            Helping professionals transform sales through authenticity,
+            emotional intelligence, and gentle self-leadership.
+          </p>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="contact.html">Work With Me</a>
+            <a class="btn btn-ghost" href="about.html">Discover My Story</a>
+          </div>
+
+          <div class="discovery">
+            <p>✨ Curious where to start? Book a free 20-minute discovery call.</p>
+            <a class="btn btn-small" href="contact.html">Book a Call</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-photo" style="background-image:url('images/hero-home.jpg')" role="img" aria-label="Coaching session photo"></div>
+          <div class="caption muted">Photo journal: a morning session beneath soft light</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="values container reveal">
+      <div class="value">
+        <div class="emoji">🤝</div>
+        <h4>Connection over Conversion</h4>
+        <p>Relationships before results — always.</p>
+      </div>
+      <div class="value">
+        <div class="emoji">💡</div>
+        <h4>Growth through Awareness</h4>
+        <p>Presence and curiosity are your power tools.</p>
+      </div>
+      <div class="value">
+        <div class="emoji">❤️</div>
+        <h4>Sales with Soul</h4>
+        <p>Integrity is the strongest strategy.</p>
+      </div>
+    </section>
+
+    <!-- FEATURED PROGRAMS -->
+    <section class="container reveal" style="margin-top:30px;">
+      <h3>Featured Programs</h3>
+      <div class="programs-preview">
+        <div class="prog-card">
+          <h4>Emotional Intelligence Workshop</h4>
+          <p>Interactive workshop to master active listening and empathy-driven communication.</p>
+          <a class="btn btn-small" href="programs.html">Learn More</a>
+        </div>
+        <div class="prog-card">
+          <h4>Confidence Coaching</h4>
+          <p>One-on-one coaching to help you speak, lead, and sell with calm assurance.</p>
+          <a class="btn btn-small" href="programs.html">Learn More</a>
+        </div>
+        <div class="prog-card">
+          <h4>Mindset Reset Sessions</h4>
+          <p>Short, guided sessions to help you overcome internal barriers to growth.</p>
+          <a class="btn btn-small" href="programs.html">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDY -->
+    <section class="container reveal" style="margin-top:30px;">
+      <h3>Mini Case Study</h3>
+      <div class="case">
+        <p><strong>Client:</strong> SaaS startup sales team</p>
+        <p class="muted">
+          Within three months, the team’s close rate increased by 28%. The secret? 
+          We replaced scripted calls with a curiosity-led framework that built trust in under 90 seconds.
+        </p>
+      </div>
+    </section>
+
+    <!-- BLOG PREVIEW -->
+    <section class="container reveal" style="margin-top:30px;">
+      <h3>From the Blog</h3>
+      <div class="blog-preview">
+        <article class="mini-post">
+          <h4>Authenticity Wins</h4>
+          <p>Discover why being real is your most persuasive strategy.</p>
+        </article>
+        <article class="mini-post">
+          <h4>Listening Sells</h4>
+          <p>Five ways to listen so deeply that clients feel heard, not sold to.</p>
+        </article>
+        <article class="mini-post">
+          <h4>Morning Confidence Rituals</h4>
+          <p>Simple breathing and mindset habits for a grounded workday.</p>
+        </article>
+      </div>
+      <div class="lead-magnet card" style="margin-top:16px;">
+        <strong>Free Guide: “7 Empathetic Questions that Close Sales Naturally”</strong>
+        <p class="muted">Download your free PDF and join the monthly Growth Circle newsletter.</p>
+        <a class="btn btn-primary" href="blog.html">Get My Copy</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Aria — Heart-centered Sales Coach</p>
+      <div class="social">
+        <a href="#">LinkedIn</a> · <a href="#">Instagram</a> · <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a class="fab fab-whatsapp" href="#" onclick="openWhatsApp()" aria-label="Chat on WhatsApp">💬</a>
+  <a class="fab fab-email" href="mailto:hello@example.com" aria-label="Email">✉️</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

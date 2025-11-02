@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Warm Human Connection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="mark">WH</div>
+        <div class="brand-text">
+          <strong>Warm Human</strong>
+          <small>Heart-centered sales coaching</small>
+        </div>
+      </a>
+
+      <!-- Simple Menu Button -->
+      <button class="nav-toggle" onclick="toggleMenu()">
+        <span class="menu-icon">☰</span>
+        <span class="menu-text">Menu</span>
+      </button>
+
+      <!-- Navigation -->
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" onclick="toggleTheme()">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- HERO -->
+    <section class="hero hero-about">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 class="handwritten">Meet Aria — A Heart-Centered Sales Coach</h1>
+          <p class="sub">From corporate scripts to authentic connections — a journey of empathy and transformation.</p>
+          <p class="muted">
+            I spent over a decade in corporate sales chasing numbers, targets, and incentives. The results were there, 
+            but something was missing — <strong>human connection</strong>. 
+            The moment I started selling with empathy and presence, everything changed.
+          </p>
+          <a href="programs.html" class="btn btn-primary" style="margin-top:10px;">Explore My Work</a>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-photo" style="background-image:url('images/about-hero.jpg')" role="img" aria-label="Aria coaching outdoors"></div>
+          <p class="muted">Captured during a reflective morning workshop in the hills.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="container about-body reveal">
+      <div class="journal">
+        <h3>My Story</h3>
+        <p>
+          The first time I ran a training session focused entirely on listening, half the room cried. 
+          Not because of emotion alone — but because they realized how rarely they felt heard.
+          That’s when I knew this was my real work: helping people rediscover the human side of influence.
+        </p>
+
+        <p>
+          Since then, I’ve guided professionals and teams across India, Singapore, and Europe to sell, speak, and 
+          serve from a place of grounded confidence. My mission is to make empathy the new competitive edge.
+        </p>
+
+        <h4>Behind the Scenes</h4>
+        <div class="gallery small">
+          <img src="images/journal-1.jpg" alt="Workshop reflection" />
+          <img src="images/journal-2.jpg" alt="Training conversation" />
+          <img src="images/journal-3.jpg" alt="Retreat moment" />
+        </div>
+      </div>
+
+      <aside class="side-card">
+        <h4>My Values</h4>
+        <ul>
+          <li>🪞 Connection before conversion</li>
+          <li>🌿 Curiosity over assumption</li>
+          <li>💬 Listening is leadership</li>
+          <li>✨ Growth through presence</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- MILESTONES -->
+    <section class="container reveal" style="margin-top:40px;">
+      <h3>Milestones & Highlights</h3>
+      <ul class="milestones">
+        <li>🎤 2017 — Spoke at “Sales with Soul” conference in Bangalore.</li>
+        <li>🌍 2019 — Trained over 500 professionals across 3 countries.</li>
+        <li>🧠 2021 — Launched “Mindset Reset” digital course.</li>
+        <li>💖 2024 — Featured in <em>Empathy in Business Journal</em>.</li>
+      </ul>
+    </section>
+
+    <!-- CTA -->
+    <section class="container intro-quote reveal" style="margin-top:30px;">
+      <blockquote>“Empathy isn’t a soft skill — it’s a superpower.”</blockquote>
+      <p class="muted">— Aria</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Aria — Heart-centered Sales Coach</p>
+      <div class="social">
+        <a href="#">LinkedIn</a> · <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a class="fab fab-whatsapp" href="#" onclick="openWhatsApp()">💬</a>
+  <a class="fab fab-email" href="mailto:hello@example.com">✉️</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
